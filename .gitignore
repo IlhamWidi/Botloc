@@ -1,0 +1,21 @@
+# Environment & secrets
+.env*
+!.env.example
+local.properties
+
+# Firebase credentials (jangan pernah commit)
+*firebase-adminsdk*.json
+service-account*.json
+google-services.json
+
+# Build & dependencies
+node_modules/
+.next/
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+*.iml
+.idea/
+.DS_Store

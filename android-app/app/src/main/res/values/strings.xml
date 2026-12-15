@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Botloc</string>
+    <string name="setup_title">Botloc Setup</string>
+    <string name="setup_subtitle">Aplikasi tracker on-demand pribadi via Telegram. Selesaikan langkah izin di bawah satu kali saja.</string>
+    <string name="btn_setup">Setup</string>
+    <string name="btn_recheck">Cek Ulang Status</string>
+    <string name="setup_done">Setup selesai, kamu bisa tutup app ini.</string>
+</resources>

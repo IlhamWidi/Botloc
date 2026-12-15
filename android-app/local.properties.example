@@ -1,0 +1,19 @@
+# Salin file ini menjadi `local.properties` di folder `android-app/`
+# JANGAN commit `local.properties` ke version control!
+
+# Path Android SDK di komputer kamu (biasanya otomatis diisi oleh Android Studio)
+# Contoh Windows: sdk.dir=C:\\Users\\NAMA_USER\\AppData\\Local\\Android\\Sdk
+sdk.dir=C:\\Users\\widi\\AppData\\Local\\Android\\Sdk
+
+# Telegram Bot Token dari @BotFather (sama dengan backend)
+TELEGRAM_BOT_TOKEN=
+
+# Telegram Chat ID milikmu (sama dengan backend)
+AUTHORIZED_CHAT_ID=
+
+# URL backend Next.js kamu yang sudah di-deploy (tanpa trailing slash)
+# Contoh: https://botloc-backend.vercel.app
+BACKEND_URL=
+
+# Secret key acak (HARUS SAMA persis dengan APP_API_SECRET di backend)
+APP_API_SECRET=
